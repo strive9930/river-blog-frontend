@@ -1,3 +1,7 @@
+> [!WARNING]
+> **已归档（Archived，2026-12-27）**：本仓库为旧前端原型，不再开发、不再部署，保留仅供参考，请勿在此基础上继续开发。
+> 个人博客的**唯一前端**是同级仓库 **`river-blog-frontend-admin`**（Portal 门户 + Admin 后台一体，接真实接口），新功能与修复一律在该仓库进行。
+
 # River Blog Frontend
 
 基于 Vue 3 和 TypeScript 的现代化博客前端系统
